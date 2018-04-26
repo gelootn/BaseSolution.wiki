@@ -1,5 +1,5 @@
-Release Notes - Base Solution - Version 0.1
-** Task
+## Release Notes - Base Solution - Version 0.1
+* Task
     * [BASE-1] - doddle export extending with filename on the excel export
     * [BASE-2] - Extend Query Sorter with more datatypes
     * [BASE-3] - Extend validation messages with fieldname
